@@ -1,0 +1,8 @@
+{
+  "name": "Diagnostic Detective: The Science of Medical Mysteries",
+  "description": "Every symptom is a clue. An interactive medical mystery and clinical science educational adventure for aspiring physicians and biomedical researchers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
